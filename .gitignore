@@ -1,0 +1,27 @@
+# Raw Bluetooth and network captures are private (docs/06-repository-rules.md). Only cleaned text
+# extracts in captures/ are committed.
+*.log
+*.cfa
+*.pcap
+*.pcapng
+*.btsnoop
+btsnoop_hci*
+bugreport*
+*.zip
+/raw/
+/private/
+
+# Local settings and secrets
+.env
+*.local.*
+secrets.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
